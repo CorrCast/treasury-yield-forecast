@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="365" viewBox="0 0 980 365" font-family="Arial,sans-serif" fill="#183552"><rect width="980" height="365" rx="14" fill="#F2F6F8"/>
+<text x="35" y="42" font-size="24" fill="#183552">10-year yield   /   How large were the daily moves?</text>
+<text x="35" y="74" font-size="15" fill="#183552">Mean absolute change in basis points   •   951 workbook outcomes   •   Grouped by target year</text>
+<text x="110" y="110" font-size="16" fill="#007D74">■  Forecast</text>
+<text x="265" y="110" font-size="16" fill="#183552">■  Observed</text>
+<text x="40" y="154" font-size="17" fill="#183552">2023</text>
+<rect x="110" y="131" width="16.39" height="15" rx="2" fill="#007D74"/>
+<text x="134.38817773749741" y="144" font-size="15" fill="#007D74">0.137</text>
+<rect x="110" y="150" width="723.39" height="15" rx="2" fill="#183552"/>
+<text x="841.3870967741937" y="163" font-size="15" fill="#183552">6.028</text>
+<text x="40" y="206" font-size="17" fill="#183552">2024</text>
+<rect x="110" y="183" width="14.02" height="15" rx="2" fill="#007D74"/>
+<text x="132.02479169982945" y="196" font-size="15" fill="#007D74">0.117</text>
+<rect x="110" y="202" width="537.60" height="15" rx="2" fill="#183552"/>
+<text x="655.6000000000005" y="215" font-size="15" fill="#183552">4.480</text>
+<text x="40" y="258" font-size="17" fill="#183552">2025</text>
+<rect x="110" y="235" width="13.27" height="15" rx="2" fill="#007D74"/>
+<text x="131.27475083068595" y="248" font-size="15" fill="#007D74">0.111</text>
+<rect x="110" y="254" width="473.25" height="15" rx="2" fill="#183552"/>
+<text x="591.2530120481928" y="267" font-size="15" fill="#183552">3.944</text>
+<text x="40" y="310" font-size="17" fill="#183552">2026</text>
+<rect x="110" y="287" width="11.59" height="15" rx="2" fill="#007D74"/>
+<text x="129.59416556810052" y="300" font-size="15" fill="#007D74">0.097</text>
+<rect x="110" y="306" width="430.59" height="15" rx="2" fill="#183552"/>
+<text x="548.5882352941177" y="319" font-size="15" fill="#183552">3.588</text>
+<text x="35" y="351" font-size="14" fill="#183552">Synthetic example history as labeled in the workbook. 2026 ends October 23.</text>
+</svg>
